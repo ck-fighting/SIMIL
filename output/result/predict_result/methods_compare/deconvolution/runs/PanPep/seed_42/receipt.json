@@ -1,0 +1,22 @@
+{
+  "method": "PanPep",
+  "seed": 42,
+  "dataset": "Health",
+  "split": "Seen",
+  "pairs": 53720,
+  "manifest_sha256": "e998091c69774d8dc8e4981eedf7223d8e2b29fb5b8ec4e61a5d486535303819",
+  "scores_sha256": "7a8c5124668e5c409830d4247405d45b7b1e272ddb97130b163036c10a0f4bfd",
+  "training": "Native project supervised refit on current train/validation tables; blinded candidate scoring after validation selection",
+  "best_epoch": 2,
+  "epochs_completed": 8,
+  "validation_auroc": 0.5333789937401403,
+  "checkpoint": "outputs/deconvolution10/specialized_refits/Health/Seen/PanPep/best.pt",
+  "checkpoint_sha256": "840e4015dfd7bf63ee05afdf41684a0b61affe332014a7ee133b7045b232055d",
+  "training_parameters": "outputs/baselines/health_split_length_targeted_811_v5_five_seeds/runs/PanPep/seed_42/PanPep/config.json",
+  "training_parameters_sha256": "a244dc7a839f4143870a9b81bf9408cf0a1c4d4b23a58175e0ae8b639c804dd1",
+  "source_sha256": {
+    "train": "9ee7b4430b19047fd30ac51c6024fb3fb4bfd3dfa11c0e1dac2f91eb0d257287",
+    "validation": "20b29377927c3653436e8471c9923f7614d489a43978002d01789098fca31b18",
+    "test": "0e07cdd152420d54506c8ddd6a174280d7eff8d52bb7e58ee5e0ebcf07d2d6d5"
+  }
+}

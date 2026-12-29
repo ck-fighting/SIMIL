@@ -1,0 +1,23 @@
+{
+  "cohort_file": "output/result/Table/Fig 6/Single_cell_SARS_data.tsv",
+  "cohort_sha256": "a5e074e612c8c0b1dcf66ea77328f994b27ceb45491a3bb34a9ce016e4420bc6",
+  "model": "SIMIL Health/Seen MIL 5-seed ensemble (seeds 42-46)",
+  "metric": "Direct SIMIL binding probability (%) + log clonal expansion",
+  "checkpoint_sha256": {
+    "seed_42": "3160de9fce281ef3ca881409cb3af2c0306ee93b75e165005cfd8f0ff0ed8973",
+    "seed_43": "25f93bf413a0e4fc8d6123b3f1a0dbd83e628a243ba17f5f36b7f2adb14fc2a1",
+    "seed_44": "8228987febf334d358459eb90703b33c405aab01ed4425753cc33a8f92db80d8",
+    "seed_45": "5af2b462651b66345bab1447fae4e31bf3ba398ddb5d795e9bffb81e375ef914",
+    "seed_46": "7f13c1e635b871bfcbad019ac72338e04ce9f7e5d292967f76c3ec2269e43d24"
+  },
+  "panel_counts": {
+    "cells": 10078,
+    "donors": 50,
+    "unique_cdr3": 4133,
+    "unique_pairs": 4207,
+    "triplets_full": 203,
+    "triplets_no_dev_cdr3": 149
+  },
+  "device": "cuda:0",
+  "torch_version": "2.12.0+cu130"
+}

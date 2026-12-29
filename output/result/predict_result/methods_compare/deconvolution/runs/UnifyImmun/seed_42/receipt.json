@@ -1,0 +1,22 @@
+{
+  "method": "UnifyImmun",
+  "dataset": "Health",
+  "split": "Seen",
+  "seed": 42,
+  "training": "Fresh fit on current singleton training table; selection by validation AUROC",
+  "best_epoch": 29,
+  "epochs_completed": 30,
+  "validation_auroc": 0.7464272078630044,
+  "training_parameters": "outputs/baselines/health_split_length_targeted_811_v5_five_seeds/runs/UnifyImmun/seed_42/UnifyImmun/config.json",
+  "training_parameters_sha256": "2aa9f316a426c2f93a9c19b8a6412e18578aaf60e2d26b41965b0d3fb509517c",
+  "checkpoint": "outputs/deconvolution10/sequence_refits/Health/Seen/UnifyImmun/best.pt",
+  "checkpoint_sha256": "4cffadbe344bd3a3c253329fd36ccf1a7c373f6026e8da6e0cde3fd9357c6886",
+  "source_sha256": {
+    "train": "9ee7b4430b19047fd30ac51c6024fb3fb4bfd3dfa11c0e1dac2f91eb0d257287",
+    "validation": "20b29377927c3653436e8471c9923f7614d489a43978002d01789098fca31b18",
+    "test": "0e07cdd152420d54506c8ddd6a174280d7eff8d52bb7e58ee5e0ebcf07d2d6d5"
+  },
+  "scores_sha256": "4c0042ce8709129a3353021a7c3e90c71eb8ac2fe75d02b726d090e6e7cc66e2",
+  "manifest_sha256": "e998091c69774d8dc8e4981eedf7223d8e2b29fb5b8ec4e61a5d486535303819",
+  "pairs": 53720
+}

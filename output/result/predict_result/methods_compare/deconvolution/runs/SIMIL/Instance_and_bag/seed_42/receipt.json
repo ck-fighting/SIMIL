@@ -1,0 +1,47 @@
+{
+  "method": "Instance + bag",
+  "mode": "Instance_and_bag",
+  "stage": 2,
+  "seed": 42,
+  "dataset": "Health",
+  "split": "Seen",
+  "checkpoint": "result/Health/SIMIL_performance/weight/Seen/seed_42/Instance_and_bag.pt",
+  "actual_checkpoint_sha256": "1d38723179bdc2d64dc3d28131593b7b03805fc666c8620a4937d4fc27ac322d",
+  "registered_checkpoint_sha256": "c79b83483442250228363e7362526e198666198b5d4b40528809fdffa17c87fa",
+  "checkpoint_binary_matches_receipt": false,
+  "archived_test_scores_sha256": "b7ce4075c84b9661086c6464d1102ce4e529249de249ebfdf707d25ed528e93a",
+  "register_test_scores": "result/Health/SIMIL_performance/Seen/Instance_and_bag/seed_42.tsv",
+  "checkpoint_data_paths": {
+    "train": "/home/dataset-local/CDR3_SIMIL/data/health/split_length_targeted_811_v5/train.tsv",
+    "validation": "/home/dataset-local/CDR3_SIMIL/data/health/split_length_targeted_811_v5/validation.tsv",
+    "test": "/home/dataset-local/CDR3_SIMIL/data/health/split_length_targeted_811_v5/test.tsv",
+    "bags": "/home/dataset-local/CDR3_SIMIL/data/health/bags.tsv"
+  },
+  "native_model_module": "src.model",
+  "native_model_class": "AnchorMotifMILModel",
+  "native_model_loading": "src.evaluate.load_model",
+  "pair_entry_point": "forward_pairs_tokens",
+  "torch_version": "2.2.2+cu121",
+  "mode_of_inference": "cpu fp32 eval",
+  "batch_size": 320,
+  "manifest_sha256": "e998091c69774d8dc8e4981eedf7223d8e2b29fb5b8ec4e61a5d486535303819",
+  "candidate_pairs": 53720,
+  "bags": 5372,
+  "replay": {
+    "replayed_pairs": 10842,
+    "mean_abs_error": 0.0004946571999665688,
+    "q99_abs_error": 0.002070280909538269,
+    "max_abs_error": 0.0038420557975769043,
+    "pearson": 0.9999972921229551,
+    "equal_classification_at_half": 0.9992621287585316
+  },
+  "threads": 4,
+  "score_array": "Ordered as candidates.tsv; no biological identifiers.",
+  "source_sha256": {
+    "src/model.py": "0cd0f63241aeea48a0e29a221f53b95ecdc94797b8fc15e75dcc3379017036f8",
+    "src/mil/model.py": "6961148bd25d6dd2ecdf064abb2f37afd4f4ca6b4af46df1f431103665f1ab3d",
+    "src/evaluate.py": "c41ac6e8b8a8061ea091e5371f4eca28bd1806542e51774827a24c801ce502f4"
+  },
+  "elapsed_seconds": 27.937,
+  "score_file_sha256": "251665134b8ef1fb6cf259518c1afad0a3063c4aa12301a6cba957a8a082bcf0"
+}

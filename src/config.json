@@ -1,0 +1,61 @@
+{
+  "mode": "MIL",
+  "weights_dir": "output/weight/SIMIL/Health/Seen/seed_42",
+  "output_dir": "outputs/health_mil/config_run",
+  "mil_init": null,
+  "base_temperature": 2.0,
+  "seed": 42,
+  "model_dim": 128,
+  "num_heads": 4,
+  "encoder_layers": 1,
+  "dropout": 0.25,
+  "bag_dropout": 0.2,
+  "batch_size": 512,
+  "bag_batch_size": 128,
+  "label_smoothing": 0.02,
+  "bag_label_smoothing": 0.04,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "ema_decay": 0.995,
+  "lr_floor": 0.2,
+  "cpu_threads": 6,
+  "amp_bfloat16": true,
+  "eval_batch_size": 2048,
+  "data_paths": {
+    "train": "data/Health/Seen/train.tsv",
+    "validation": "data/Health/Seen/validation.tsv",
+    "test": "data/Health/Seen/test.tsv",
+    "bags": "data/Health/Seen/bags.tsv"
+  },
+  "plans": {},
+  "Instance_only": {
+    "epochs": 20,
+    "lr": 0.00015,
+    "warmup_epochs": 3,
+    "initialization": "random"
+  },
+  "Instance_and_bag": {
+    "epochs": 50,
+    "lr": 0.0003,
+    "warmup_epochs": 1,
+    "bag_head_weight": 1.0,
+    "dropout_consistency_weight": 1.0,
+    "initialization": "random"
+  },
+  "MIL": {
+    "rounds": 8,
+    "epochs": 4,
+    "mc_draws": 10,
+    "top_percent": 8,
+    "pseudo_fractions": [
+      0.035,
+      0.035,
+      0.025,
+      0.015
+    ],
+    "lr": 0.0001,
+    "warmup_epochs": 2,
+    "lr_schedule_epochs": 30,
+    "dropout_consistency_weight": 2.0
+  }
+}

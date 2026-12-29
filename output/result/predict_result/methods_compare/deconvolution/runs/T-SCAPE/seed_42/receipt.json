@@ -1,0 +1,22 @@
+{
+  "method": "T-SCAPE",
+  "dataset": "Health",
+  "split": "Seen",
+  "seed": 42,
+  "training": "Fresh fit on current singleton training table; selection by validation AUROC",
+  "best_epoch": 13,
+  "epochs_completed": 19,
+  "validation_auroc": 0.7557941814202354,
+  "training_parameters": "outputs/baselines/health_split_length_targeted_811_v5_five_seeds/runs/T-SCAPE/seed_42/T-SCAPE/config.json",
+  "training_parameters_sha256": "afc67687057fd706d2938960d48ce4dbeb65d5aaa0caa8244532d1630d28eb83",
+  "checkpoint": "outputs/deconvolution10/sequence_refits/Health/Seen/T-SCAPE/best.pt",
+  "checkpoint_sha256": "82162f5950a82048354988924ff8c4d693e0395a08c3b804de713ea8c5ba3bba",
+  "source_sha256": {
+    "train": "9ee7b4430b19047fd30ac51c6024fb3fb4bfd3dfa11c0e1dac2f91eb0d257287",
+    "validation": "20b29377927c3653436e8471c9923f7614d489a43978002d01789098fca31b18",
+    "test": "0e07cdd152420d54506c8ddd6a174280d7eff8d52bb7e58ee5e0ebcf07d2d6d5"
+  },
+  "scores_sha256": "475eee5e617a16b15f279297e2925e089f73aafcb2f54429f11b24dd9462aed8",
+  "manifest_sha256": "e998091c69774d8dc8e4981eedf7223d8e2b29fb5b8ec4e61a5d486535303819",
+  "pairs": 53720
+}

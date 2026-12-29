@@ -1,0 +1,30 @@
+{
+  "pdb_id": "7N1F",
+  "rosetta_protocol": "Flex ddG (talaris2014, backrub_trials=10000, nstruct=5, chains_to_move=D,E on 7N1F_trunc_premin.pdb)",
+  "wt_baseline_REU": {
+    "vdW": -43.19843,
+    "ElectHB": -28.34086,
+    "Sol": 42.57601,
+    "dG": -28.96327,
+    "E_int": -71.53929
+  },
+  "num_cdr3b_mutants": 17,
+  "num_peptide_mutants": 1,
+  "correlation_simil_prob_vs_dG": {
+    "pearson_r": -0.8258816702112085,
+    "pearson_p": 4.424466203069242e-05,
+    "spearman_rho": -0.752450980392157,
+    "spearman_p": 0.0004921108243565306
+  },
+  "correlation_simil_rank_vs_dG": {
+    "pearson_r": 0.6702839652876571,
+    "pearson_p": 0.0032357462751225574,
+    "spearman_rho": 0.752450980392157,
+    "spearman_p": 0.0004921108243565306
+  },
+  "showcased_cards": [
+    "Q100A",
+    "D97A",
+    "D97R"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "method": "ERGO-II",
+  "dataset": "Health",
+  "split": "Seen",
+  "seed": 42,
+  "training": "Fresh fit on current singleton training table; selection by validation AUROC",
+  "best_epoch": 10,
+  "epochs_completed": 16,
+  "validation_auroc": 0.7356895884063969,
+  "training_parameters": "outputs/baselines/health_split_length_targeted_811_v5_five_seeds/runs/ERGO-II/seed_42/ERGO-II/config.json",
+  "training_parameters_sha256": "ea5a97f1282ddf9d890b7c8b19ec9b88fffe9f5fa94383c810483c8fb21f6796",
+  "checkpoint": "outputs/deconvolution10/sequence_refits/Health/Seen/ERGO-II/best.pt",
+  "checkpoint_sha256": "3991def53e0bc0e5ffd04d0e8330d06e203bf64fa9c57f49a0f904ebe078ed2b",
+  "source_sha256": {
+    "train": "9ee7b4430b19047fd30ac51c6024fb3fb4bfd3dfa11c0e1dac2f91eb0d257287",
+    "validation": "20b29377927c3653436e8471c9923f7614d489a43978002d01789098fca31b18",
+    "test": "0e07cdd152420d54506c8ddd6a174280d7eff8d52bb7e58ee5e0ebcf07d2d6d5"
+  },
+  "scores_sha256": "5cf314787689f835a8508c21510472a5984eb1cab473f53bd7c5f0e18bdcb36f",
+  "manifest_sha256": "e998091c69774d8dc8e4981eedf7223d8e2b29fb5b8ec4e61a5d486535303819",
+  "pairs": 53720
+}

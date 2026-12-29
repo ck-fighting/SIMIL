@@ -1,0 +1,24 @@
+{
+  "method": "deepAntigen",
+  "seed": 42,
+  "dataset": "Health",
+  "split": "Seen",
+  "pairs": 53720,
+  "manifest_sha256": "e998091c69774d8dc8e4981eedf7223d8e2b29fb5b8ec4e61a5d486535303819",
+  "scores_sha256": "e4440ccd0511220e9f377f51772d23a65bc1089100ea11f440857f9329338235",
+  "training": "Native project supervised refit on current train/validation tables; blinded candidate scoring after validation selection",
+  "best_epoch": 30,
+  "epochs_completed": 30,
+  "validation_auroc": 0.6924015320935208,
+  "checkpoint": "outputs/deconvolution10/specialized_refits/Health/Seen/deepAntigen/best.pt",
+  "checkpoint_sha256": "dff0c9441def72f6c1547d59ec6ac9d2cf3451a8631e4ecaa5be538d4e6a8088",
+  "training_parameters": "outputs/baselines/health_split_length_targeted_811_v5_five_seeds/runs/deepAntigen/seed_42/deepAntigen/config.json",
+  "training_parameters_sha256": "37796d3e1ab3baaa79f65adb47371da2fac2315e00a9fa3fe8220de55579aeb0",
+  "source_sha256": {
+    "train": "9ee7b4430b19047fd30ac51c6024fb3fb4bfd3dfa11c0e1dac2f91eb0d257287",
+    "validation": "20b29377927c3653436e8471c9923f7614d489a43978002d01789098fca31b18",
+    "test": "0e07cdd152420d54506c8ddd6a174280d7eff8d52bb7e58ee5e0ebcf07d2d6d5"
+  },
+  "graph_cache": "outputs/baselines/health_split_length_targeted_811_v5_five_seeds/features/deepantigen_graphs.sqlite3",
+  "graph_manifest_sha256": "3ec06fafccfdd8ff3a6e426aa68877bff198b157ddba91ea11ddc6102ce62f95"
+}

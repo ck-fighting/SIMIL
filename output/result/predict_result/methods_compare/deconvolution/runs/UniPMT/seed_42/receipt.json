@@ -1,0 +1,23 @@
+{
+  "method": "UniPMT",
+  "seed": 42,
+  "dataset": "Health",
+  "split": "Seen",
+  "pairs": 53720,
+  "manifest_sha256": "e998091c69774d8dc8e4981eedf7223d8e2b29fb5b8ec4e61a5d486535303819",
+  "scores_sha256": "54f66a3daff8fbcb9fbd598cf20e37c89cdd3e02fd87d4b7d0d814c990f7b585",
+  "training": "Native project supervised refit on current train/validation tables; blinded candidate scoring after validation selection",
+  "best_epoch": 82,
+  "epochs_completed": 94,
+  "validation_auroc": 0.5791576718330813,
+  "checkpoint": "outputs/deconvolution10/specialized_refits/Health/Seen/UniPMT/best.pt",
+  "checkpoint_sha256": "fc87e4daeb1a73802cdc3b4037d7b4a5182fb488d7dde544828b843e70389131",
+  "training_parameters": "outputs/baselines/health_split_length_targeted_811_v5_five_seeds/runs/UniPMT/seed_42/UniPMT/config.json",
+  "training_parameters_sha256": "96c488dffc364f5bb8d7805a046ade57b04c5c75bcf41f20f0d6c51d07936b7c",
+  "source_sha256": {
+    "train": "9ee7b4430b19047fd30ac51c6024fb3fb4bfd3dfa11c0e1dac2f91eb0d257287",
+    "validation": "20b29377927c3653436e8471c9923f7614d489a43978002d01789098fca31b18",
+    "test": "0e07cdd152420d54506c8ddd6a174280d7eff8d52bb7e58ee5e0ebcf07d2d6d5"
+  },
+  "esm_feature_manifest_sha256": "47d96ecf55d9617ef0a84eaa1f88558cb48d552a009d47aae0482503ac4f02aa"
+}

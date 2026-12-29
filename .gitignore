@@ -1,0 +1,21 @@
+# Virtual environments
+/.venv-baselines/
+/.venv-dlptcr/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Baselines and analysis scripts
+/baselines/
+/scripts/
+
+# Additional outputs
+/output/manuscript/
+/output/others/
+
+# Additional weights
+/output/weight/baselines/
+/output/weight/deconvolution10/
+/output/weight/pretrained/
+/output/weight/resources/

@@ -1,0 +1,27 @@
+# SIMIL v2 | Linux x86-64 | Python 3.11
+#   python -m pip install -r requirements.txt
+#   python -m pip check
+#   python -m src.run batch --help
+
+# PyTorch with CUDA 12.9
+--find-links https://download.pytorch.org/whl/cu129/torch/
+torch==2.9.1+cu129
+
+# Numerical routines, training and evaluation
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.5.3
+threadpoolctl==3.6.0
+
+
+# Sequence analysis and figures
+biopython==1.86
+logomaker==0.8.7
+matplotlib==3.10.9
+Pillow==12.3.0
+
+
+# Some local analysis scripts call ClustalW, PyMOL or Rosetta as external programs.
+# Local baselines use separate environments with their own version pins in
+# baselines/environment-torch.lock.txt and baselines/environment-tensorflow.lock.txt.

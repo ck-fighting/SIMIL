@@ -1,0 +1,48 @@
+{
+  "model_config": "src/config.json",
+  "device": "auto",
+  "seeds": [42, 43, 44, 45, 46],
+  "datasets": {
+    "Health": {
+      "data_dir": "data/Health",
+      "default_splits": ["Unseen"],
+      "bags": "data/Health/{split}/bags.tsv",
+      "exclude_known_candidates": false,
+      "mil_precision": "numpy_tf32",
+      "mil_precision_by_seed": {"42": "numpy_fp32"},
+      "splits": {
+        "Seen": {
+          "runs_dir": "outputs/health_mil/health_seen_seed_runs",
+          "results_dir": "result/Health/SIMIL_performance_seen",
+          "weights_dir": "output/weight/SIMIL/Health/Seen"
+        },
+        "Unseen": {
+          "runs_dir": "outputs/health_mil/health_unseen_seed_runs",
+          "results_dir": "result/Health/SIMIL_performance_unseen",
+          "weights_dir": "output/weight/SIMIL/Health/Unseen"
+        }
+      }
+    },
+    "Random": {
+      "data_dir": "data/Random",
+      "exclude_known_candidates": true,
+      "runs_dir": "outputs/random_mil/{split}",
+      "results_dir": "result/Random/SIMIL_performance/{split}",
+      "export_weights_dir": "result/Random/SIMIL_performance/Weight/{split}",
+      "weights_dir": "output/weight/SIMIL/Random/{split}",
+      "splits": {
+        "Seen": {
+          "bags": "data/Random/Seen/bags.tsv",
+          "shared_plan": true,
+          "shared_bag_seed": 1189407518194710874,
+          "mil_precision": "numpy_tf32"
+        },
+        "Unseen": {
+          "bags": "data/Random/Unseen/bags.tsv",
+          "shared_plan": false,
+          "mil_precision": "checkpoint"
+        }
+      }
+    }
+  }
+}

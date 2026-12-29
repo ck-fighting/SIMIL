@@ -1,0 +1,33 @@
+{
+  "method": "MINT",
+  "seed": 42,
+  "dataset": "Health",
+  "split": "Seen",
+  "pairs": 53720,
+  "manifest_sha256": "e998091c69774d8dc8e4981eedf7223d8e2b29fb5b8ec4e61a5d486535303819",
+  "scores_sha256": "f56a4981812322014bc0bcc58c0ff5333baa8b366f87c18daa879c0793f18f23",
+  "training": "Native project supervised refit on current train/validation tables; blinded candidate scoring after validation selection",
+  "best_epoch": 5,
+  "epochs_completed": 11,
+  "validation_auroc": 0.757597821367369,
+  "checkpoint": "outputs/deconvolution10/specialized_refits/Health/Seen/MINT/best.pt",
+  "checkpoint_sha256": "86c18e7672c07e86a54cf67739111cf06a3c492b510a30993c7869bc831de50f",
+  "training_parameters": "outputs/baselines/health_split_length_targeted_811_v5_five_seeds/runs/MINT/seed_42/MINT/config.json",
+  "training_parameters_sha256": "e416f8585f37e358bafd29c57d6edcdc8f267f595de90cbf646ae444815cfb97",
+  "source_sha256": {
+    "train": "9ee7b4430b19047fd30ac51c6024fb3fb4bfd3dfa11c0e1dac2f91eb0d257287",
+    "validation": "20b29377927c3653436e8471c9923f7614d489a43978002d01789098fca31b18",
+    "test": "0e07cdd152420d54506c8ddd6a174280d7eff8d52bb7e58ee5e0ebcf07d2d6d5"
+  },
+  "unused_downstream_readme_hash_differences": {
+    "downstream/Antibody/in_silico/README.md": {
+      "archived_sha256": "27a316db0534f49c5a7b5305cd8a2cc554f02418c508726cc0eb6915f82810d3",
+      "actual_sha256": "89a425114d3b6df0dcca495e2522aa013beb07455cf54a7deb6c0d63ef315887"
+    },
+    "downstream/CovidVariants/README.md": {
+      "archived_sha256": "089ee29f92a8894e9b125224806a4a2b773f416cc55a0fce3c5e2c22c5fc93b0",
+      "actual_sha256": "98c111ff8ab4d7fa8ad4e6190745f5a45665ef63a5b0711b132aa9f43f0b767f"
+    }
+  },
+  "current_prefix_manifest_sha256": "f3ebf5a1736aca6800264ee5bfdd4b8726f852703a6e11de17fa8df957b8d63d"
+}

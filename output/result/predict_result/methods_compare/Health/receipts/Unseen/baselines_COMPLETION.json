@@ -1,0 +1,1434 @@
+{
+  "state": "complete",
+  "updated_at_utc": "2026-11-19T19:47:51.743342+00:00",
+  "verified_runs": 35,
+  "expected_runs": 35,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "jobs": [
+    {
+      "method": "PanPep",
+      "seed": 42,
+      "state": "verified"
+    },
+    {
+      "method": "PanPep",
+      "seed": 43,
+      "state": "verified"
+    },
+    {
+      "method": "PanPep",
+      "seed": 44,
+      "state": "verified"
+    },
+    {
+      "method": "PanPep",
+      "seed": 45,
+      "state": "verified"
+    },
+    {
+      "method": "PanPep",
+      "seed": 46,
+      "state": "verified"
+    },
+    {
+      "method": "UniPMT",
+      "seed": 42,
+      "state": "verified"
+    },
+    {
+      "method": "UniPMT",
+      "seed": 43,
+      "state": "verified"
+    },
+    {
+      "method": "UniPMT",
+      "seed": 44,
+      "state": "verified"
+    },
+    {
+      "method": "UniPMT",
+      "seed": 45,
+      "state": "verified"
+    },
+    {
+      "method": "UniPMT",
+      "seed": 46,
+      "state": "verified"
+    },
+    {
+      "method": "UnifyImmun",
+      "seed": 42,
+      "state": "verified"
+    },
+    {
+      "method": "UnifyImmun",
+      "seed": 43,
+      "state": "verified"
+    },
+    {
+      "method": "UnifyImmun",
+      "seed": 44,
+      "state": "verified"
+    },
+    {
+      "method": "UnifyImmun",
+      "seed": 45,
+      "state": "verified"
+    },
+    {
+      "method": "UnifyImmun",
+      "seed": 46,
+      "state": "verified"
+    },
+    {
+      "method": "T-SCAPE",
+      "seed": 42,
+      "state": "verified"
+    },
+    {
+      "method": "T-SCAPE",
+      "seed": 43,
+      "state": "verified"
+    },
+    {
+      "method": "T-SCAPE",
+      "seed": 44,
+      "state": "verified"
+    },
+    {
+      "method": "T-SCAPE",
+      "seed": 45,
+      "state": "verified"
+    },
+    {
+      "method": "T-SCAPE",
+      "seed": 46,
+      "state": "verified"
+    },
+    {
+      "method": "deepAntigen",
+      "seed": 42,
+      "state": "verified"
+    },
+    {
+      "method": "deepAntigen",
+      "seed": 43,
+      "state": "verified"
+    },
+    {
+      "method": "deepAntigen",
+      "seed": 44,
+      "state": "verified"
+    },
+    {
+      "method": "deepAntigen",
+      "seed": 45,
+      "state": "verified"
+    },
+    {
+      "method": "deepAntigen",
+      "seed": 46,
+      "state": "verified"
+    },
+    {
+      "method": "ERGO-II",
+      "seed": 42,
+      "state": "verified"
+    },
+    {
+      "method": "ERGO-II",
+      "seed": 43,
+      "state": "verified"
+    },
+    {
+      "method": "ERGO-II",
+      "seed": 44,
+      "state": "verified"
+    },
+    {
+      "method": "ERGO-II",
+      "seed": 45,
+      "state": "verified"
+    },
+    {
+      "method": "ERGO-II",
+      "seed": 46,
+      "state": "verified"
+    },
+    {
+      "method": "MINT",
+      "seed": 42,
+      "state": "verified"
+    },
+    {
+      "method": "MINT",
+      "seed": 43,
+      "state": "verified"
+    },
+    {
+      "method": "MINT",
+      "seed": 44,
+      "state": "verified"
+    },
+    {
+      "method": "MINT",
+      "seed": 45,
+      "state": "verified"
+    },
+    {
+      "method": "MINT",
+      "seed": 46,
+      "state": "verified"
+    }
+  ],
+  "split": {
+    "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+    "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+    "files_sha256": {
+      "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+      "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+      "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+    },
+    "seed": null
+  },
+  "ordered_test_rows_verified": true,
+  "dropped_rows_per_seed": 0,
+  "test_rows_per_seed": 10842,
+  "runs": [
+    {
+      "method": "PanPep",
+      "seed": 42,
+      "best_epoch": 15,
+      "epochs_completed": 21,
+      "validation_auroc": 0.5491053770275807,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.5393796920234875,
+        "auprc": 0.5141521088318195,
+        "macro_auprc": 0.710947580330326,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5384615384615384,
+        "f1": 0.558885754583921,
+        "mcc": 0.07725503211046063,
+        "brier": 0.2506695667065486
+      },
+      "prediction_sha256": "defd827e5d137ff8b5914025926cc0cb29b84557178159da5e833fec3eab3e6d",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/PanPep/seed_42.tsv",
+      "status_sha256": "ea40ff255955eeab2e1e7c55f2d8aa190ed02a8f80ea27f3186436b25b97ea8e",
+      "checkpoint_sha256": "d2fc20303d41310f71e3eac3a64bc63f8a00619f24e291cec44fe36affebb2da"
+    },
+    {
+      "method": "PanPep",
+      "seed": 43,
+      "best_epoch": 7,
+      "epochs_completed": 13,
+      "validation_auroc": 0.5885366233780376,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.5703068552777717,
+        "auprc": 0.5681451130507322,
+        "macro_auprc": 0.7000426425768685,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5207526286662977,
+        "f1": 0.6336200817938231,
+        "mcc": 0.05269502778453465,
+        "brier": 0.24861490466993807
+      },
+      "prediction_sha256": "0daba54a038c4ddf7d7446fb50c435288b68b6f95dd0db13c44eed08eecd3dce",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/PanPep/seed_43.tsv",
+      "status_sha256": "61a60ed925221bb3c74fa9d72b10ac28e784430e4a374f5a0c9e748f71dcd950",
+      "checkpoint_sha256": "93d32349ba968059b9be11a1ea73f598f0fc9b62877f46b08ef8f8ac2411032b"
+    },
+    {
+      "method": "PanPep",
+      "seed": 44,
+      "best_epoch": 1,
+      "epochs_completed": 7,
+      "validation_auroc": 0.5244423089749156,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.5048881587761164,
+        "auprc": 0.5044819184149424,
+        "macro_auprc": 0.5615327246898018,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5009223390518355,
+        "f1": 0.0649732158285813,
+        "mcc": 0.005106951252876801,
+        "brier": 0.25023896795928224
+      },
+      "prediction_sha256": "1383ac177aa74746127c92bbf4433ea826831a0e28e71f576f9c5d302cccf323",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/PanPep/seed_44.tsv",
+      "status_sha256": "c9c270ac048946fd067a3265c0b25ea44169e3b44de108e1428899b8c1592739",
+      "checkpoint_sha256": "1d31d052c196ff2370bad046538f9ccd4eb4e7d43472cb9fcf7d9dff113b5cc2"
+    },
+    {
+      "method": "PanPep",
+      "seed": 45,
+      "best_epoch": 21,
+      "epochs_completed": 27,
+      "validation_auroc": 0.594177064603549,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6084332993355859,
+        "auprc": 0.579201601399985,
+        "macro_auprc": 0.7359237655692836,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5809813687511529,
+        "f1": 0.5709698743979601,
+        "mcc": 0.16213941348264693,
+        "brier": 0.24376091782606443
+      },
+      "prediction_sha256": "58a7817c22cb222150eb8a9383c8826dceef464a23ffaf6095b4836b1d8010ec",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/PanPep/seed_45.tsv",
+      "status_sha256": "e7637da120241dab8af8620f0bf866a0a410ea5d0fe0328566f890674191ddca",
+      "checkpoint_sha256": "d680352ed9824addaeb9e2bfdd65b66daa83207723b15088076dbf3a1bb8c998"
+    },
+    {
+      "method": "PanPep",
+      "seed": 46,
+      "best_epoch": 10,
+      "epochs_completed": 16,
+      "validation_auroc": 0.5536104615472566,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.5216220195696493,
+        "auprc": 0.5198967415046588,
+        "macro_auprc": 0.6644545413540432,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5062719055524811,
+        "f1": 0.6436322481858731,
+        "mcc": 0.019693027994279282,
+        "brier": 0.24992235204459431
+      },
+      "prediction_sha256": "af5241e19694af3dd5e5c43bb87ef8d6b7a13748e6a68547626032cd520d54d0",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/PanPep/seed_46.tsv",
+      "status_sha256": "13754be7d243ec087a0abdf1c2f6b8f31b38ba9c89685cde80b96a6968357550",
+      "checkpoint_sha256": "c12e711115a02f98b22ca22fa4cde2c99b16bf340f2b98adb43cf3b8b0c0819b"
+    },
+    {
+      "method": "UniPMT",
+      "seed": 42,
+      "best_epoch": 40,
+      "epochs_completed": 52,
+      "validation_auroc": 0.573939131405331,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.5704974141669168,
+        "auprc": 0.5733236999145348,
+        "macro_auprc": 0.6914753959677771,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5157719977863863,
+        "f1": 0.0611587982832618,
+        "mcc": 0.12658886186942184,
+        "brier": 0.4842279872386036
+      },
+      "prediction_sha256": "563d4cde3a93486a753793f8e60ef6033a2537d390178aa9de7667af895ca045",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/UniPMT/seed_42.tsv",
+      "status_sha256": "132f094715a28de537df621783227f503dcdc68f792acf9b2de5c596c47bb380",
+      "checkpoint_sha256": "964509e94b6e6a27d08b336d0d9f3fc7cbdfdeea7564b284bbe5062d1fbad4f6"
+    },
+    {
+      "method": "UniPMT",
+      "seed": 43,
+      "best_epoch": 39,
+      "epochs_completed": 51,
+      "validation_auroc": 0.6274877123540692,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.5998179618154694,
+        "auprc": 0.5926778204552388,
+        "macro_auprc": 0.7405445976502376,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5157719977863863,
+        "f1": 0.0611587982832618,
+        "mcc": 0.12658886186942184,
+        "brier": 0.4842279889184047
+      },
+      "prediction_sha256": "7e12bf89e72fed348366a9adef485acd9907fee57ca7633e3806af7c544a1483",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/UniPMT/seed_43.tsv",
+      "status_sha256": "e87aa6060af4d5db54818b809d893fb9d6d23e2f95311ed55118e0c0e5c590de",
+      "checkpoint_sha256": "f7c8bf2345af2669b4fe72dcaad9375f555db161d17c9cb3f050945b3bafea8c"
+    },
+    {
+      "method": "UniPMT",
+      "seed": 44,
+      "best_epoch": 38,
+      "epochs_completed": 50,
+      "validation_auroc": 0.5814140252708319,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.5613453811468726,
+        "auprc": 0.564101684576578,
+        "macro_auprc": 0.7221266905873376,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5157719977863863,
+        "f1": 0.0611587982832618,
+        "mcc": 0.12658886186942184,
+        "brier": 0.4842279901796796
+      },
+      "prediction_sha256": "c8d8fb976114e4ec861a69db159d9af86d2a264118c4072b4c646dcb45eb9fda",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/UniPMT/seed_44.tsv",
+      "status_sha256": "cdf7a2acfbc31f5d64a14fd8104df9f77d7ecce787e0c251d811c4a81e8bd40d",
+      "checkpoint_sha256": "55e7bbb9e7d045f28096d3408633477d5c461851e0ce191b69ffc75faae92c58"
+    },
+    {
+      "method": "UniPMT",
+      "seed": 45,
+      "best_epoch": 4,
+      "epochs_completed": 16,
+      "validation_auroc": 0.5987528600848532,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.5865911332064142,
+        "auprc": 0.5920897134460797,
+        "macro_auprc": 0.7046137050041187,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5157719977863863,
+        "f1": 0.0611587982832618,
+        "mcc": 0.12658886186942184,
+        "brier": 0.4749307679712745
+      },
+      "prediction_sha256": "848070002c4810b551769bb0c8bd52e6b1fce224e80516fffb617657662dc250",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/UniPMT/seed_45.tsv",
+      "status_sha256": "9e77d9b65d7af08e4f95ce36742aa7c598a6977b6707b6f006ee840e2498f27d",
+      "checkpoint_sha256": "cbd12a54c7b2633f425b28b4d096a85a56076ef600cda7f2a951afebcfca406f"
+    },
+    {
+      "method": "UniPMT",
+      "seed": 46,
+      "best_epoch": 5,
+      "epochs_completed": 17,
+      "validation_auroc": 0.5540976287667709,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.529422037271209,
+        "auprc": 0.5522631488038221,
+        "macro_auprc": 0.7083973839521585,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5157719977863863,
+        "f1": 0.0611587982832618,
+        "mcc": 0.12658886186942184,
+        "brier": 0.4804383850628231
+      },
+      "prediction_sha256": "7c7a50a44302476a6c0bd35a6f0b5ae47ace4471ba0a4dcdfbf0800b88897ceb",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/UniPMT/seed_46.tsv",
+      "status_sha256": "7a609d0a3014c6de66597dc42a330f4658a6b4caabaf5330e47267ea6960fd84",
+      "checkpoint_sha256": "55214be3a7aee21396e896925484757a04767ef8fb7d753fb5adecfc0ceb4bb4"
+    },
+    {
+      "method": "UnifyImmun",
+      "seed": 42,
+      "best_epoch": 11,
+      "epochs_completed": 17,
+      "validation_auroc": 0.6746713539617875,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6733446157807057,
+        "auprc": 0.6644731567241009,
+        "macro_auprc": 0.7708250746150779,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6249769415237041,
+        "f1": 0.6342867422198237,
+        "mcc": 0.2502784726187779,
+        "brier": 0.2286280588454576
+      },
+      "prediction_sha256": "a71219b33bfeb84ae32ad4b60af6dabd4e335066a9d45cc0c1277a7f82106c90",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/UnifyImmun/seed_42.tsv",
+      "status_sha256": "7b64f74afa59c4403a6304d1b0469281e1f7ce8be8aae79e55b2bd0eb2344948",
+      "checkpoint_sha256": "eebe559f4bc9372703a00ab1c0841d8c1d50468e5ed729ee3246f9e91deff181"
+    },
+    {
+      "method": "UnifyImmun",
+      "seed": 43,
+      "best_epoch": 2,
+      "epochs_completed": 8,
+      "validation_auroc": 0.671441550822738,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6513658087195051,
+        "auprc": 0.633516024984947,
+        "macro_auprc": 0.765398146648739,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6079136690647482,
+        "f1": 0.6104645835242372,
+        "mcc": 0.2158458517014899,
+        "brier": 0.23204167966385805
+      },
+      "prediction_sha256": "0838aed30e3654d80965d89179f3d35368d62a0586f01fa01d4208bd5297cb59",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/UnifyImmun/seed_43.tsv",
+      "status_sha256": "0f81ba7c5fd27c00f1e80f00094c74ce6c2008e382f00176780817ae75f568eb",
+      "checkpoint_sha256": "701956a916463dc511219a93fde4051711f6888477403bf902ae8f43f447abff"
+    },
+    {
+      "method": "UnifyImmun",
+      "seed": 44,
+      "best_epoch": 7,
+      "epochs_completed": 13,
+      "validation_auroc": 0.6714411254680603,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6470029799667142,
+        "auprc": 0.6358803443394978,
+        "macro_auprc": 0.7992486869192481,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6041320789522229,
+        "f1": 0.6082511865644395,
+        "mcc": 0.2083102237981061,
+        "brier": 0.2371284173184369
+      },
+      "prediction_sha256": "7dfb209ef2d6e05cd7f742ca6fac123251c8ff9093281967d67080de8b25711f",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/UnifyImmun/seed_44.tsv",
+      "status_sha256": "89497e7f70aa87281791919d2e07ac4cc31cce3600f4bd29081d11119af4ed28",
+      "checkpoint_sha256": "53fb5c096778e61ebfc347bf1d8138880bb445f93c983b1bb008d88697075a11"
+    },
+    {
+      "method": "UnifyImmun",
+      "seed": 45,
+      "best_epoch": 10,
+      "epochs_completed": 16,
+      "validation_auroc": 0.6775113620741517,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.665427795688612,
+        "auprc": 0.6558316547649161,
+        "macro_auprc": 0.772618033723609,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6192584394023243,
+        "f1": 0.625883632408918,
+        "mcc": 0.23866662010191997,
+        "brier": 0.2325171290227428
+      },
+      "prediction_sha256": "411df04219d0341c86a76637fa88ab5fb3eae00fa75a3a99f1d658deb2e1cd79",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/UnifyImmun/seed_45.tsv",
+      "status_sha256": "b6468d9910690a197ec2972b043aa3e057076af79a46d33057d646d5656a5a8b",
+      "checkpoint_sha256": "3c4f4909ba47d9177d0b8c29b284bed87383f0ee909c9746d87fec4c39f9f22b"
+    },
+    {
+      "method": "UnifyImmun",
+      "seed": 46,
+      "best_epoch": 12,
+      "epochs_completed": 18,
+      "validation_auroc": 0.6805529883037672,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6657598445529472,
+        "auprc": 0.662503470325252,
+        "macro_auprc": 0.800453639305962,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6155690831949825,
+        "f1": 0.636617262423714,
+        "mcc": 0.2327049193152638,
+        "brier": 0.2297741904508315
+      },
+      "prediction_sha256": "2615c6b16a3ee792ab3a4ac0d0a5536de8cb8e0b4070dd7746ee5092cb7bcd17",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/UnifyImmun/seed_46.tsv",
+      "status_sha256": "09db84221d63c3f9a46dbd1b92fe70328a5e08d8a268fd717cf4c06574d9224e",
+      "checkpoint_sha256": "d211cad82e1e49f00ff5341d16ab68079a951019a8dfc7fe8b5f0d8990f51baf"
+    },
+    {
+      "method": "T-SCAPE",
+      "seed": 42,
+      "best_epoch": 10,
+      "epochs_completed": 16,
+      "validation_auroc": 0.6976322376650547,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.694030497793243,
+        "auprc": 0.699110290282317,
+        "macro_auprc": 0.7885272409178118,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6324478878435713,
+        "f1": 0.627256570947526,
+        "mcc": 0.26499859931613273,
+        "brier": 0.2214622693779021
+      },
+      "prediction_sha256": "6fc6e131816b8825bc98f452c5254bb73a484bd17a5069b9ba399c297fac9471",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/T-SCAPE/seed_42.tsv",
+      "status_sha256": "9d4c111d6ffacbf825f57fa1affacbe33c9ebd366127d4f03f2fe2bce5dfc294",
+      "checkpoint_sha256": "d498fcf3316cc996ca01cdd3a61b31bc24e8e3acdec81ff7b52843ef2badf212"
+    },
+    {
+      "method": "T-SCAPE",
+      "seed": 43,
+      "best_epoch": 5,
+      "epochs_completed": 11,
+      "validation_auroc": 0.6983293939818779,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6864439911184586,
+        "auprc": 0.684376791771572,
+        "macro_auprc": 0.7908290579472415,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.620734181885261,
+        "f1": 0.5635746126087879,
+        "mcc": 0.2502047646165037,
+        "brier": 0.224382237498735
+      },
+      "prediction_sha256": "916905ee4acc4355fa473f96790544fdb4c1271529c47c3aa71f1c92d8db767b",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/T-SCAPE/seed_43.tsv",
+      "status_sha256": "265937b02453b47040aaa4437b99495ecedfb18b61f041b50728e7d4558680b0",
+      "checkpoint_sha256": "8e5a91331750bf42b67a0538ff2e4031145a187999049967d9be8142508f98af"
+    },
+    {
+      "method": "T-SCAPE",
+      "seed": 44,
+      "best_epoch": 5,
+      "epochs_completed": 11,
+      "validation_auroc": 0.6961750065674763,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6760122871010587,
+        "auprc": 0.6735703415751527,
+        "macro_auprc": 0.8052597953083305,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6205497140748939,
+        "f1": 0.6178710756083967,
+        "mcc": 0.24112312543415745,
+        "brier": 0.2265127265037885
+      },
+      "prediction_sha256": "3b6d47f8f405e8c6e31c614c7a4e10d6d384bd93b664868f78f9e4e7e548c2bb",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/T-SCAPE/seed_44.tsv",
+      "status_sha256": "bd30860efb9f6911adca1b8f092881ac5f74cf72972e3fe5e10cf3b86c66f56b",
+      "checkpoint_sha256": "80debe73ecfb20c55d653065597461a09e6721b88255abdf7f60556e0148aec3"
+    },
+    {
+      "method": "T-SCAPE",
+      "seed": 45,
+      "best_epoch": 5,
+      "epochs_completed": 11,
+      "validation_auroc": 0.6942827227055008,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6812635966744888,
+        "auprc": 0.6785516035619463,
+        "macro_auprc": 0.8186803237032341,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.625622578859989,
+        "f1": 0.6520956544098739,
+        "mcc": 0.25420618184559557,
+        "brier": 0.22609571341468543
+      },
+      "prediction_sha256": "fce48bf0a76c74086da12c9f38dfa6f82a1d580d80769d0c9d3900358d47b7cc",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/T-SCAPE/seed_45.tsv",
+      "status_sha256": "d12969b2b53801850a954c8923ecabe16e28ed71229ebb8ab93dc0079a506c87",
+      "checkpoint_sha256": "f36b96f7ecf0313da8900eaef9b65880775ad12c325383fd985ce73e40654016"
+    },
+    {
+      "method": "T-SCAPE",
+      "seed": 46,
+      "best_epoch": 9,
+      "epochs_completed": 15,
+      "validation_auroc": 0.6907962605539002,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.680465869524805,
+        "auprc": 0.6828083383032186,
+        "macro_auprc": 0.7941831369427654,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6231322634200332,
+        "f1": 0.6047591410330818,
+        "mcc": 0.2473358013884168,
+        "brier": 0.22973778622715887
+      },
+      "prediction_sha256": "f7ca26f2e0cfe1ee6b56505b82887389fbba93c6dba2162e13acceaf72791e82",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/T-SCAPE/seed_46.tsv",
+      "status_sha256": "7d29f803b87960c2d6835d6da98e05eb3dd7e0602bc3540e4ec8f2fe3b4fd5dd",
+      "checkpoint_sha256": "a07f1961f6f30384e68695c27eac5abe501a10fbb2de10e51e10f4088e2a5677"
+    },
+    {
+      "method": "deepAntigen",
+      "seed": 42,
+      "best_epoch": 13,
+      "epochs_completed": 19,
+      "validation_auroc": 0.6457333863268548,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6302206627699416,
+        "auprc": 0.6087235654525367,
+        "macro_auprc": 0.7555645473180892,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5916805017524442,
+        "f1": 0.599692558097477,
+        "mcc": 0.1835080856452082,
+        "brier": 0.23746225983760313
+      },
+      "prediction_sha256": "3dcd3015b71bf701980d5aed30e8b1a7d506b403010883fb06eda4435912f404",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/deepAntigen/seed_42.tsv",
+      "status_sha256": "6ce7075fa17c3af411dbb31675bee7a364ac25fe0c8f8e85201e5314ba1aafa8",
+      "checkpoint_sha256": "b69dab4a6381c65733d51d4d40e3e170229f5e873d325a0d1a82690960ae6ac4"
+    },
+    {
+      "method": "deepAntigen",
+      "seed": 43,
+      "best_epoch": 6,
+      "epochs_completed": 12,
+      "validation_auroc": 0.6399247598617631,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6305957575261999,
+        "auprc": 0.605811194755809,
+        "macro_auprc": 0.7727188338389834,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5954620918649696,
+        "f1": 0.6168093657172812,
+        "mcc": 0.19212040833044614,
+        "brier": 0.23724595446412053
+      },
+      "prediction_sha256": "bd29a78460878a5374ac0b773f75dbc0e6db0d6aea0e02f650a74541a28648ab",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/deepAntigen/seed_43.tsv",
+      "status_sha256": "311a26c1a2339d4b3951c8966848309760cbf5b0873d0764ce542bd8851b91ec",
+      "checkpoint_sha256": "f665b29b2386a65ba232924a92658f0254396d3076dc009da7c1efb6cb2b3238"
+    },
+    {
+      "method": "deepAntigen",
+      "seed": 44,
+      "best_epoch": 5,
+      "epochs_completed": 11,
+      "validation_auroc": 0.647960084036473,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6182863508690728,
+        "auprc": 0.5844354874290021,
+        "macro_auprc": 0.7278209851566373,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.5830105146651909,
+        "f1": 0.5606840928967058,
+        "mcc": 0.166885317496658,
+        "brier": 0.24002891389249648
+      },
+      "prediction_sha256": "58964fdc6e29493a1cfc646d129fa506af80ca6363027916e029b8d821233a07",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/deepAntigen/seed_44.tsv",
+      "status_sha256": "0281fcfa24a7bda80f8d76a6a95341e54aada4c62316dd22937b559c0fca9e5b",
+      "checkpoint_sha256": "a88f47ee6b4299229aafc8dceb34d5cfc6e6ccc1e1b1d3139eb52509c5b419e4"
+    },
+    {
+      "method": "deepAntigen",
+      "seed": 45,
+      "best_epoch": 15,
+      "epochs_completed": 21,
+      "validation_auroc": 0.6464677016283258,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6414622760945812,
+        "auprc": 0.6126023809735801,
+        "macro_auprc": 0.7633488378654123,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6036709094263051,
+        "f1": 0.5829370086382608,
+        "mcc": 0.20837436713663535,
+        "brier": 0.23580262613789818
+      },
+      "prediction_sha256": "b0be0238ad36871b0417565fa1296b00038495e01948b57641e4fd40a0002bc9",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/deepAntigen/seed_45.tsv",
+      "status_sha256": "8015d59f474449eb5ec2e10df5e37c5efa56c905dbaf171ef1180d0ef67b943b",
+      "checkpoint_sha256": "cd27bae08432563234d3f673904199d9363db19de6023eda841b164cb29318ca"
+    },
+    {
+      "method": "deepAntigen",
+      "seed": 46,
+      "best_epoch": 9,
+      "epochs_completed": 15,
+      "validation_auroc": 0.6493746265385929,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6439030292091728,
+        "auprc": 0.6114138691363347,
+        "macro_auprc": 0.7454105191216417,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6067146282973621,
+        "f1": 0.6253733965911088,
+        "mcc": 0.21449609704803563,
+        "brier": 0.23539302376039004
+      },
+      "prediction_sha256": "7066ec5a9d9fbe312af54db4e36085bece72fedba6dabfe7fe630dfa9154019f",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/deepAntigen/seed_46.tsv",
+      "status_sha256": "5d63d507720f55a765401e2b3af44f3cde24beb1e76aabf99ed554329f438af7",
+      "checkpoint_sha256": "f0e2497e5b70c8a592902ef7bd88304850a5ab4e614ef3eb1697db4b2e3be2fa"
+    },
+    {
+      "method": "ERGO-II",
+      "seed": 42,
+      "best_epoch": 8,
+      "epochs_completed": 14,
+      "validation_auroc": 0.6825442266779731,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6795260909317755,
+        "auprc": 0.6740776009795706,
+        "macro_auprc": 0.7821639530641694,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6271905552481092,
+        "f1": 0.6096948628814214,
+        "mcc": 0.25540959136687563,
+        "brier": 0.22529297860709052
+      },
+      "prediction_sha256": "577d72513f899ad695ef20f39c8e47867103c3b60de90a8cbffc5f299595640e",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/ERGO-II/seed_42.tsv",
+      "status_sha256": "4570721ac0c486f591b1f330058e78fdc9119849d41b90122656a368d7c9a17e",
+      "checkpoint_sha256": "8eea4fea4ca33174dd4d8b901b0b6d357a75d20fe8e3c4b704bc97cde56626d8"
+    },
+    {
+      "method": "ERGO-II",
+      "seed": 43,
+      "best_epoch": 10,
+      "epochs_completed": 16,
+      "validation_auroc": 0.6922764097615155,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6853263292052492,
+        "auprc": 0.6878564433167643,
+        "macro_auprc": 0.8044131833912643,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6244235380926029,
+        "f1": 0.583640081799591,
+        "mcc": 0.25376428808202695,
+        "brier": 0.22509719546464796
+      },
+      "prediction_sha256": "6faf9a14484fa54b60facb6646c4405d94694036c0a8fca0b24a8e04144c8af4",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/ERGO-II/seed_43.tsv",
+      "status_sha256": "1c06e09d0f381047b7d5cc5204fa9295b20b2143d445da82b3167d4124cee508",
+      "checkpoint_sha256": "f41ba0dfbf3e8c71ec731fea3dcc55f54c762d5b088a5d2392dc6a020476b6e6"
+    },
+    {
+      "method": "ERGO-II",
+      "seed": 44,
+      "best_epoch": 9,
+      "epochs_completed": 15,
+      "validation_auroc": 0.6874744957335224,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6804331002015466,
+        "auprc": 0.6790680578564274,
+        "macro_auprc": 0.7914405389830175,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6226710938941155,
+        "f1": 0.5919201995012469,
+        "mcc": 0.24817686732967587,
+        "brier": 0.2251225573144957
+      },
+      "prediction_sha256": "38a0cdde6c2e1cc364141e3c3daabab162ed446771975ba72d94b2b1774cbe8a",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/ERGO-II/seed_44.tsv",
+      "status_sha256": "21b5db0fa299a0add55173f7eaf8163a13e2fc4c14f0ab56b1ef9b50d2bd18b3",
+      "checkpoint_sha256": "26477727bb9a1e8c3f683eea0a31b86d7c48d75d086e569c661eda51a315b821"
+    },
+    {
+      "method": "ERGO-II",
+      "seed": 45,
+      "best_epoch": 12,
+      "epochs_completed": 18,
+      "validation_auroc": 0.6912324532688338,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6947487686918279,
+        "auprc": 0.696595149623186,
+        "macro_auprc": 0.8065151436495647,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6302342741191662,
+        "f1": 0.5914603077550188,
+        "mcc": 0.26529170669298824,
+        "brier": 0.22237338144350166
+      },
+      "prediction_sha256": "2356eefb64e955ede531061cdcdeb68f3989200c675b8760f291289ddc422b98",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/ERGO-II/seed_45.tsv",
+      "status_sha256": "49f5a3b9e377199efc56b9a157f1b870b046346854424aff099af9910eb71188",
+      "checkpoint_sha256": "cf756063fe86ca50f11a14f67ab4db415b393694a9baa1e4244d506a7e065a4f"
+    },
+    {
+      "method": "ERGO-II",
+      "seed": 46,
+      "best_epoch": 12,
+      "epochs_completed": 18,
+      "validation_auroc": 0.6861422848828267,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6853713147144368,
+        "auprc": 0.6873783615961233,
+        "macro_auprc": 0.7868723639984915,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.624792473713337,
+        "f1": 0.6138219100056957,
+        "mcc": 0.2499887638891055,
+        "brier": 0.22358676376729736
+      },
+      "prediction_sha256": "c0eadca2e1b0417bae20db5a4230d9530cf94cd70315ad86b57cb0285f016220",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/ERGO-II/seed_46.tsv",
+      "status_sha256": "82af8690240b2b6409927b7642de0e77b23fe6db6d18ffc78642810fc9a00c65",
+      "checkpoint_sha256": "1d1c2a6ad8e3911d851bb30ada0ed222945e0979d50c88efdaf889ada86411b5"
+    },
+    {
+      "method": "MINT",
+      "seed": 42,
+      "best_epoch": 4,
+      "epochs_completed": 10,
+      "validation_auroc": 0.6791659237138297,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6777829364791339,
+        "auprc": 0.6733014578835527,
+        "macro_auprc": 0.7976555896152933,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6275594908688434,
+        "f1": 0.6390775831247765,
+        "mcc": 0.25564021910967827,
+        "brier": 0.22847795422352105
+      },
+      "prediction_sha256": "ff43115621db3278c04f4e89cf6ee798bfd03628cfeae306df0de51d789026c2",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/MINT/seed_42.tsv",
+      "status_sha256": "a64b18f77887a41ccd6eecef516f5fbb404c80c1e152dad0f2ab849f19dec4dc",
+      "checkpoint_sha256": "2b44c36a2f2e0a960919a26f8254b3f8b4b1f75666ec5a662ee96674ed146b21"
+    },
+    {
+      "method": "MINT",
+      "seed": 43,
+      "best_epoch": 3,
+      "epochs_completed": 9,
+      "validation_auroc": 0.6883584167822497,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6761614164460013,
+        "auprc": 0.672426347299268,
+        "macro_auprc": 0.7916888364234621,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6255303449548054,
+        "f1": 0.6544092611508342,
+        "mcc": 0.2546421723840476,
+        "brier": 0.23249699608579405
+      },
+      "prediction_sha256": "9bb8558b9afe0cdc29cf64b3e72b9c27f5184b410c4e0e605b52dbae1b9c34d9",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/MINT/seed_43.tsv",
+      "status_sha256": "e2929ea529a02051a074f9617386569a3a116bfabb014246974854b2b637ce31",
+      "checkpoint_sha256": "73969e0593e2922cf8f631ff75bba9d86148bb29fa845e06b732aada02cd3b52"
+    },
+    {
+      "method": "MINT",
+      "seed": 44,
+      "best_epoch": 4,
+      "epochs_completed": 10,
+      "validation_auroc": 0.6835946825901309,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6658668808004127,
+        "auprc": 0.6623739185756109,
+        "macro_auprc": 0.7761979533920207,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6132632355653939,
+        "f1": 0.6029732032951425,
+        "mcc": 0.22683141440061155,
+        "brier": 0.23193415296845343
+      },
+      "prediction_sha256": "da0172a00a55dfe2f2f41f15c7747ccf4d92be2dc83e798618cb6164ed096bf3",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/MINT/seed_44.tsv",
+      "status_sha256": "fe9832f47318ab6d80bf80c108dd11b9023a99db469747b517cded2919c80d14",
+      "checkpoint_sha256": "af70fdb724c480a94635557b81cd08c396d49c6dbe997924c584d7c746a5528e"
+    },
+    {
+      "method": "MINT",
+      "seed": 45,
+      "best_epoch": 1,
+      "epochs_completed": 7,
+      "validation_auroc": 0.683172815820744,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.671774512619269,
+        "auprc": 0.6526141370483727,
+        "macro_auprc": 0.7621519252554964,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6211953514111788,
+        "f1": 0.6697225572979494,
+        "mcc": 0.2535867278938708,
+        "brier": 0.23015540722793798
+      },
+      "prediction_sha256": "74e5158265cc561b8b53cde2f3b232d088b24f5c445278bb7c91d45dd37d8b6a",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/MINT/seed_45.tsv",
+      "status_sha256": "493b7a0c9bcfad254aa63d430c100d94d83959d843fc299a30fe838fc52687f3",
+      "checkpoint_sha256": "c8c1eb4bb1621437c1d02067090384ba511d36df00732e89e48039f29c6f3584"
+    },
+    {
+      "method": "MINT",
+      "seed": 46,
+      "best_epoch": 3,
+      "epochs_completed": 9,
+      "validation_auroc": 0.682114261155522,
+      "data": {
+        "directory": "/home/dataset-local/CDR3_SIMIL/data/health/Unseen",
+        "manifest_sha256": "520839fd1c5ca901a1390c85d0a3ea8fa107c747d9b719daa3d49af79af5d582",
+        "files_sha256": {
+          "train.tsv": "1e1cca3911bd233d266098745689e57bc53b57b6e32be5ef74a4b2ba93a4031d",
+          "validation.tsv": "a7c2c1152b9cb30e29cfc2b08e5b210a2b3b7ed30286c167e13b1fcdc81b68ff",
+          "test.tsv": "ca8d2f029f03343f157e97ef764acb7740c642bcea6e46dbecf74655aa52ff17"
+        },
+        "seed": null
+      },
+      "test": {
+        "rows": 10842,
+        "positives": 5421,
+        "negatives": 5421,
+        "auroc": 0.6781947478499257,
+        "auprc": 0.6702038529013734,
+        "macro_auprc": 0.7963244220952316,
+        "macro_auprc_eligible_peptides": 75,
+        "macro_auprc_excluded_single_class_peptides": 0,
+        "accuracy": 0.6228555617044825,
+        "f1": 0.5917939502845163,
+        "mcc": 0.24860692673886442,
+        "brier": 0.22714028512022744
+      },
+      "prediction_sha256": "58270c37ca3ce2722a635cac954b7dc3e7080266ad1128fd195e529c9a99d183",
+      "prediction": "/home/dataset-local/CDR3_SIMIL/result/Health/methods/Unseen/MINT/seed_46.tsv",
+      "status_sha256": "bca8bb00cbe31138401355c45b5c999dff3a81dffe4dbccf51050846c1bfea40",
+      "checkpoint_sha256": "77e5d05af51c2205f1c1790ffdead4e1249281538c845a5731ab379bbba7b59b"
+    }
+  ],
+  "statistics_sha256": {
+    "mean_variance.tsv": "2ab388880a885dc540489ded7e86d52104ead219c33c29d577db867dcc201ae0",
+    "metrics_by_seed.tsv": "73009558a4bcff43127556a9d9699f57ca5b0a5c35820a75d9c67c9b2a789443"
+  }
+}

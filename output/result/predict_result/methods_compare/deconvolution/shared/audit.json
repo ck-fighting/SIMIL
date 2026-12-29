@@ -1,0 +1,51 @@
+{
+  "dataset": "Health",
+  "split": "Seen",
+  "test_sha256": "0e07cdd152420d54506c8ddd6a174280d7eff8d52bb7e58ee5e0ebcf07d2d6d5",
+  "candidates_sha256": "e998091c69774d8dc8e4981eedf7223d8e2b29fb5b8ec4e61a5d486535303819",
+  "truth_sha256": "511caa7c2b5da7a23723d61eb62ebc6e22ac4f7764f0747f77c80790eeb40c1b",
+  "test_rows": 10842,
+  "test_unique_cdr3": 10794,
+  "tcr_with_test_positive": 5372,
+  "tcr_only_test_negatives": 5422,
+  "insufficient_decoys": 0,
+  "bags": 5372,
+  "pairs": 53720,
+  "positive_pairs": 5372,
+  "decoys": 48348,
+  "strict_holdout_bags": 5372,
+  "exact_cdr3_overlap_with_training_singletons": 0,
+  "exact_cdr3_overlap_with_validation_singletons": 0,
+  "exact_cdr3_overlap_with_training_bags": 0,
+  "exact_candidate_pair_overlap_with_train_or_validation_singletons": {},
+  "positive_peptide_pool_size": 17,
+  "pool_peptides_in_training_singleton_positives": 17,
+  "pool_peptides_in_training_bag_candidates": 2,
+  "extra_known_positive_candidate_links_excluded": 48,
+  "ambiguous_weak_only_candidate_links_excluded": 0,
+  "original_test_positive_counts_per_retained_tcr": {
+    "1": 5328,
+    "2": 40,
+    "3": 4
+  },
+  "decoys_by_absolute_length_difference": {
+    "0": 35775,
+    "1": 3829,
+    "2": 8744
+  },
+  "anchor_position_histogram": {
+    "1": 576,
+    "2": 598,
+    "3": 504,
+    "4": 525,
+    "5": 532,
+    "6": 504,
+    "7": 538,
+    "8": 515,
+    "9": 542,
+    "10": 538
+  },
+  "ordered_panel_sha256": "701ebe2a0e6aab29f4ba1dd528a7edea4902022c1d757f8fa50ca60bd0a41e4c",
+  "test_pool_peptide_frequency_top1_diagnostic": 0.3291139240506329,
+  "test_pool_peptide_frequency_note": "Descriptive shortcut diagnostic uses full test positive frequencies. Not a predictive baseline."
+}
