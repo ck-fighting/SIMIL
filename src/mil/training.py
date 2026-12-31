@@ -149,19 +149,11 @@ def train_round(net, real, validation, pseudo, unit_weights, orders, cfg, folder
             key = (metrics["auroc"], -(epoch + 1), variant == "ema")
             if best is None or key > best:
                 best = key
-                torch.save(dict(
-                    mode=STAGE_NAMES[3],
-                    stage=3,
-                    round_index=round_index,
-                    epoch=epoch + 1,
-                    variant=variant,
-                    arch="lean_temp_mil",
-                    student_kind="kernel_transfer_tau2",
-                    base_temperature=float(cfg.get("base_temperature", 2.0)),
-                    validation=metrics,
-                    model=candidate.state_dict(),
-                    config=to_named_config(cfg),
-                ), folder / "best.pt")
+                saved_config = {k: cfg[k] for k in ("model_dim", "num_heads", "encoder_layers",
+                    "dropout", "bag_dropout", "amp_bfloat16", "eval_batch_size", "seed", "cpu_threads",
+                    "base_temperature", "kernel_dimensions")}
+                torch.save(dict(mode=STAGE_NAMES[3], stage=3, config=saved_config, model=candidate.state_dict()),
+                           folder / "best.pt")
         history.append(row)
         print(f"MIL round {round_index}/{schedule['rounds']}, epoch {epoch + 1}/{schedule['epochs']}: validation AUROC "
               f"EMA {row['ema']['auroc']:.6f}, student {row['student']['auroc']:.6f}", flush=True)
@@ -201,10 +193,8 @@ def _resolve_orders(config, n_train, epochs):
     return orders, plan_id
 
 
-def train_mil(stage2_path, output, config, assets=None, device="cuda:0"):
+def train_mil(stage2_path, output, config, device="cuda:0"):
     """Initialize PeptideKernel + TransferHead from Stage 2 and train pairs, then run 8-round self-iteration."""
-    if assets is not None:
-        raise ValueError("External mil_init assets are not used in SIMIL v2; set mil_init to null.")
     schedule = validate_schedule(config["stage3"])
     rounds, epochs = schedule["rounds"], schedule["epochs"]
     output = Path(output)
@@ -281,6 +271,3 @@ def train_mil(stage2_path, output, config, assets=None, device="cuda:0"):
         teacher = net
         parent_sha = receipt["best_sha256"]
     return output / f"round_{rounds:02d}" / "best.pt"
-
-
-train_stage3 = train_mil  # Previous Python API.

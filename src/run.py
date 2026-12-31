@@ -18,31 +18,16 @@ RUN_CONFIG = Path(__file__).with_name("run_config.json")
 
 
 def single_run(argv, settings):
-    """Preserve the module dispatch of the previous shell launcher."""
-    # The core CLI accepts --config both before and after the command.
+    """Dispatch single train/evaluate/predict commands to src."""
     offset = 2 if argv[0] == "--config" else int(argv[0].startswith("--config="))
     if offset and len(argv) > offset and argv[offset] in ("train", "evaluate", "predict"):
         argv = [argv[offset], *argv[:offset], *argv[offset + 1:]]
-    command, *rest = argv
     options = {arg.partition("=")[0] for arg in argv}
-    modern = {"--mode", "--weights", "--input", "--base-checkpoint", "--stage2-checkpoint",
-              "--mil-precision", "--help", "-h"}
-    legacy_eval = command == "evaluate" and options & {"--output", "--checkpoint", "--split"} and not options & modern
-    if legacy_eval:
-        module, argv = "src.evaluate", rest
-    elif command in ("predict", "evaluate") or (command == "train" and options & modern):
-        module = "src"
-        if "--config" not in options:
-            argv = [*argv, "--config", settings["model_config"]]
-    else:
-        module = "src.train"
-        if command == "train":
-            argv = rest
-        if "--config" not in options and ROOT / settings["model_config"] != ROOT / "src/config.json":
-            argv = [*argv, "--config", settings["model_config"]]
+    if "--config" not in options:
+        argv = [*argv, "--config", settings["model_config"]]
     if settings["device"] != "auto" and "--device" not in options:
         argv = [*argv, "--device", settings["device"]]
-    os.execv(sys.executable, [sys.executable, "-B", "-m", module, *argv])
+    os.execv(sys.executable, [sys.executable, "-B", "-m", "src", *argv])
 
 
 def split_settings(dataset, split):
@@ -130,7 +115,6 @@ def prepare_split(model_config, spec, split, folder):
         counts[part] = len(records)
         del records
     config["data_paths"] = {k: str(v) for k, v in paths.items()}
-    config["mil_init"] = None
     for name in ("Instance_only", "Instance_and_bag"):
         config[name]["initialization"] = "random"
     config["MIL"]["exclude_known_candidates"] = spec["exclude_known_candidates"]

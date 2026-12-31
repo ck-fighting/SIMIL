@@ -1,17 +1,15 @@
-"""Evaluate fixed EMA checkpoints on an explicitly selected data split."""
+"""Load checkpoints, score TCR-peptide pairs, and compute evaluation metrics."""
 from __future__ import annotations
 
-import argparse
 import csv
 import json
-from pathlib import Path
 
 import numpy as np
 import torch
 from sklearn import metrics
 
-from . import data, model as network, utils
-from .train import configure_runtime, load_config
+from . import model as network, utils
+from .train import configure_runtime
 from .mil.model import MILModel
 from .utils import STAGE_NAMES, matches_mode, weight_path
 
@@ -105,65 +103,3 @@ def score_table(args):
             writer = csv.DictWriter(handle, fields, delimiter="\t", lineterminator="\n")
             writer.writeheader()
             writer.writerows(rows)
-
-
-def evaluate(output=None, checkpoint=None, device="cuda:0", split="test", config_path=None):
-    if output is not None:
-        output = Path(output).resolve()
-        checkpoints = [output / f"stage{stage}/final_ema.pt" for stage in (1, 2, 3)]
-        result_path = output / "metrics.json"
-        summary = json.loads(result_path.read_text()) if result_path.exists() else {"stages": {}}
-        prediction_paths = [output / f"stage{stage}/{split}_predictions.npz" for stage in (1, 2, 3)]
-        if (any(split in row for row in summary["stages"].values())
-                or any(path.exists() for path in prediction_paths)):
-            raise FileExistsError(f"Saved results already exist for split {split}")
-        config = load_config(config_path or output / "config.json")
-    else:
-        checkpoints = [Path(checkpoint).resolve()]
-        result_path, prediction_paths = None, []
-        saved = torch.load(checkpoints[0], map_location="cpu", weights_only=False)
-        config = load_config(config_path) if config_path else saved["config"]
-        del saved
-    for path in checkpoints:
-        if not path.is_file():
-            raise FileNotFoundError(f"Checkpoint not found: {path}")
-    configure_runtime(config)
-    records = data.load_pairs(config["data_paths"][split])
-    packed = data.pack_pairs(records, device)
-    amp = bool(config["amp_bfloat16"]) and str(device).startswith("cuda")
-    results = {}
-    for index, path in enumerate(checkpoints):
-        saved = torch.load(path, map_location=device, weights_only=False)
-        model = network.build_model(config).to(device)
-        model.load_state_dict(saved["model"])
-        metric, probability = utils.predict(model, packed, config["eval_batch_size"], amp)
-        stage = int(saved["stage"])
-        results[f"stage{stage}"] = dict(epoch=int(saved["epoch"]), **{split: metric})
-        if prediction_paths:
-            if stage != index + 1:
-                raise ValueError("Checkpoint stage does not match its directory")
-            summary["stages"].setdefault(f"stage{stage}", {"epoch": int(saved["epoch"])})[split] = metric
-            np.savez_compressed(prediction_paths[index], probability=probability,
-                target=packed["targets"].cpu().numpy(), pair_id=np.asarray([row.pair_id for row in records]))
-        del model, saved
-    result = dict(split=split, stages=results)
-    if result_path is not None:
-        result_path.write_text(json.dumps(summary, indent=2) + "\n")
-    print(json.dumps(result, indent=2))
-    return result
-
-
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    source = parser.add_mutually_exclusive_group(required=True)
-    source.add_argument("--output", type=Path, help="Run directory containing the three stage checkpoints")
-    source.add_argument("--checkpoint", type=Path, help="Evaluate a single checkpoint without writing result files")
-    parser.add_argument("--config", type=Path)
-    parser.add_argument("--split", choices=("validation", "test"), default="test")
-    parser.add_argument("--device", default="cuda:0")
-    args = parser.parse_args()
-    evaluate(args.output, args.checkpoint, args.device, args.split, args.config)
-
-
-if __name__ == "__main__":
-    main()

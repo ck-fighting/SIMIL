@@ -114,9 +114,6 @@ def load_bags(path, split=None):
     return records
 
 
-read_pairs, read_bags = load_pairs, load_bags
-
-
 def load_inputs(config):
     paths = config["data_paths"]
     return dict(

@@ -122,8 +122,6 @@ def aligned_slots(features, valid, reverse=False):
 
 
 class AnchorMotifMILModel(nn.Module):
-    architecture, embedding_dim, hidden_dim = "anchor_motif", 256, 256
-
     def __init__(self, config):
         super().__init__()
         dim, heads = int(config.get("model_dim", 128)), int(config.get("num_heads", 4))
@@ -169,12 +167,6 @@ class AnchorMotifMILModel(nn.Module):
             cdr3_embeddings=t_mean, peptide_embeddings=p_mean,
             unfused_cdr3_embeddings=_masked_pools(tcr, t_valid)[0],
             unfused_peptide_embeddings=_masked_pools(peptide, p_valid)[0])
-
-    def forward_pairs(self, cdr3s, peptides):
-        if any(len(peptide) > 15 for peptide in peptides):
-            raise ValueError("Peptides must have at most 15 residues")
-        device = next(self.parameters()).device
-        return self.forward_pairs_tokens(tokenize_sequences(cdr3s, device), tokenize_sequences(peptides, device))
 
     def forward(self, t_tokens, p_tokens):
         return self.forward_pairs_tokens(t_tokens, p_tokens)

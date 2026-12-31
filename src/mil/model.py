@@ -91,6 +91,3 @@ class MILModel(AnchorMotifMILModel):
             instance_probabilities=logits.sigmoid(),
         )
         return out
-
-
-FixedStage3Model = MILModel  # Previous Python API.

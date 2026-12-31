@@ -13,12 +13,12 @@
       "splits": {
         "Seen": {
           "runs_dir": "outputs/health_mil/health_seen_seed_runs",
-          "results_dir": "result/Health/SIMIL_performance_seen",
+          "results_dir": "outputs/health_mil/health_seen_results",
           "weights_dir": "output/weight/SIMIL/Health/Seen"
         },
         "Unseen": {
           "runs_dir": "outputs/health_mil/health_unseen_seed_runs",
-          "results_dir": "result/Health/SIMIL_performance_unseen",
+          "results_dir": "outputs/health_mil/health_unseen_results",
           "weights_dir": "output/weight/SIMIL/Health/Unseen"
         }
       }
@@ -27,8 +27,7 @@
       "data_dir": "data/Random",
       "exclude_known_candidates": true,
       "runs_dir": "outputs/random_mil/{split}",
-      "results_dir": "result/Random/SIMIL_performance/{split}",
-      "export_weights_dir": "result/Random/SIMIL_performance/Weight/{split}",
+      "results_dir": "outputs/random_mil/{split}_results",
       "weights_dir": "output/weight/SIMIL/Random/{split}",
       "splits": {
         "Seen": {

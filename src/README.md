@@ -49,7 +49,7 @@ PY="${PYTHON_EXECUTABLE:-python}"
 |---|---|---|---|
 | **Stage 1 (`Instance_only`)** | 仅精确配对样本（singleton）BCE 监督；随机初始化 `AnchorMotifMILModel`。 | 20 epochs，AdamW `lr=1.5e-4`，warmup 3 | `Instance_only.pt` |
 | **Stage 2 (`Instance_and_bag`)** | 独立随机初始化，单配对 BCE + 正负肽袋门控注意力 BCE + R-Drop 对称 KL 一致性。 | 50 epochs，AdamW `lr=3e-4`，`bag_head_weight=1.0`，`dropout_consistency_weight=1.0` | `Instance_and_bag.pt` |
-| **Stage 3 (`MIL`, SIMIL v2)** | 继承同种子 `Instance_and_bag.pt` 底座 + 当轮训练集拟合的 `PeptideKernel` + L2 归一化 `TransferHead`；每轮通过 10 次 MC Dropout 综合实例预测概率与归一化袋注意力（减 1 倍标准差惩罚），从阳性训练袋筛选 Top 8% 高置信伪阳性配对，经 SAM 锐度感知极小化与 R-Drop 联合微调。 | 8 rounds × 4 epochs，`mc_draws=10`，`top_percent=8`，`base_temperature=2.0`，`lr=1e-4`，`pseudo_fractions=[0.035, 0.035, 0.025, 0.015]`，`mil_init=null` | `MIL.pt` |
+| **Stage 3 (`MIL`, SIMIL v2)** | 继承同种子 `Instance_and_bag.pt` 底座 + 当轮训练集拟合的 `PeptideKernel` + L2 归一化 `TransferHead`；每轮通过 10 次 MC Dropout 综合实例预测概率与归一化袋注意力（减 1 倍标准差惩罚），从阳性训练袋筛选 Top 8% 高置信伪阳性配对，经 SAM 锐度感知极小化与 R-Drop 联合微调。 | 8 rounds × 4 epochs，`mc_draws=10`，`top_percent=8`，`base_temperature=2.0`，`lr=1e-4`，`pseudo_fractions=[0.035, 0.035, 0.025, 0.015]` | `MIL.pt` |
 
 ### SIMIL v2 Stage-3 核心前向公式（`src/mil/model.py`）
 
@@ -66,7 +66,7 @@ PY="${PYTHON_EXECUTABLE:-python}"
 
 - **配对表（`train` / `validation` / `test` / `predict --input`）**：支持制表符分隔 TSV。
   - **训练/验证/评估**：需包含 `CDR3`、`Epitope`、`Label`（或 `label`）3 列（亦兼容含 `PairID`、`Source`、`Split` 的 6 列文件）；`predict` 仅需 `CDR3` 和 `Epitope`。
-  - 序列要求：1–34 个标准 20 种氨基酸字符（自动去空格转大写；`forward_pairs` 要求肽段长度 ≤ 15）。
+  - 序列要求：1–34 个标准 20 种氨基酸字符（自动去空格转大写）。
 - **多肽袋表（`bags`）**：需包含 `CDR3`、`Epitope_candidates`（或 `Epitope`，候选肽段以英文逗号 `,` 分隔）以及 `BagLabel`（或 `Label` / `label`，`0` 或 `1`）。
 
 ---
@@ -80,7 +80,7 @@ PY="${PYTHON_EXECUTABLE:-python}"
 | [`run.py`](run.py) | 单次命令转发、多种子调度、检查与导出 |
 | [`run_config.json`](run_config.json) | 设备、种子、数据与输出目录、MIL 复评精度 |
 | [`__main__.py`](__main__.py) | CLI 入口（`train` / `evaluate` / `predict` 子命令、文件锁、阶段调度） |
-| [`config.json`](config.json) | SIMIL v2 默认超参数、数据路径（默认 `Health/Seen`）与权重路径（`mil_init: null`） |
+| [`config.json`](config.json) | SIMIL v2 默认超参数、数据路径（默认 `Health/Seen`）与权重路径 |
 | [`data.py`](data.py) | TSV 解析（兼容 3 列与历史多列）、基于 SHA-256 的规范 `PairID`/`BagID`、张量打包与 `PackedBags` |
 | [`model.py`](model.py) | Stage 1/2 模型 `AnchorMotifMILModel`：词表编码 `VOCAB`、`EndAwareEncoder`（Conv1d motif3/5 + Transformer）、`MaskedCrossBlock` 双向交叉注意力、`tcr_slots`/`peptide_slots` 对齐、门控注意力 `GatedAttention` |
 | [`losses.py`](losses.py) | 实例 BCE、袋级注意力 BCE 及双向对称 KL 散度（R-Drop `binary_symmetric_kl`） |
@@ -99,13 +99,7 @@ PY="${PYTHON_EXECUTABLE:-python}"
 | [`mil/training.py`](mil/training.py) | 自迭代多轮筛选–微调（`train_mil`）、SAM 锐度感知优化器两步扰动及断点轮次校验 |
 
 <a id="runner"></a>
-## 5. 统一入口
-
-| 原入口 | 迁移后的命令 |
-|---|---|
-| `run_current.sh` | `python -m src.run train`、`evaluate`、`predict`，保留原参数 |
-| `run_health_unseen.py` | `python -m src.run batch --dataset Health --split Unseen` |
-| `run_random.py` | `python -m src.run batch --dataset Random` |
+## 5. 批量运行与复评
 
 `batch` 默认训练全部三个阶段并导出预测。**只检查输入时加 `--check`，只复评已有权重时加 `--evaluate`。** 两个选项互斥。复评不读取训练袋，也不会启动训练。
 
@@ -124,7 +118,7 @@ python -m src.run batch --dataset Random --split Unseen --evaluate --output outp
 - `data_dir` 下按划分读取配对表。`bags` 指定各划分的训练袋文件。Random/Unseen 使用 [data/Random/Unseen/bags.tsv](../data/Random/Unseen/bags.tsv)，与 Seen 分开，详见[数据说明](../data/Random/README.md)。Random/Seen 使用共享采样计划，`shared_bag_seed` 保留原有的袋采样顺序。
 - `runs_dir` 存放每次训练的新目录和每个种子的配置。`results_dir` 接收预测表，`export_weights_dir` 可选，用于额外导出权重。重复训练会更新同一导出目录下同名的结果，请按需分开目录。
 - `weights_dir` 是批量复评的权重来源，下设 `seed_42` 等子目录。Health/Unseen 的三阶段权重位于[正式权重目录](../output/weight/SIMIL/Health/Unseen/)。复评默认输出全部阶段，可用 `--mode MIL` 限定阶段。`--output` 指定指标目录，文件写入 `<目录>/<数据集>/<划分>/seed_<种子>.json`。
-- 单次运行继续支持 `python -m src`。统一入口兼容旧版 `evaluate --checkpoint`、`evaluate --output <运行目录>` 和仅带 `--output` 的训练命令。单次评估写指标时请同时指定 `--mode` 或 `--weights`，以区分记录指标的 JSON 文件和旧版运行目录。
+- 单次运行支持 `python -m src.run` 或 `python -m src` 的 `train`、`evaluate`、`predict` 子命令。
 
 ### 复评精度
 

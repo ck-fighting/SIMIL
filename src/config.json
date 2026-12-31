@@ -2,7 +2,6 @@
   "mode": "MIL",
   "weights_dir": "output/weight/SIMIL/Health/Seen/seed_42",
   "output_dir": "outputs/health_mil/config_run",
-  "mil_init": null,
   "base_temperature": 2.0,
   "seed": 42,
   "model_dim": 128,

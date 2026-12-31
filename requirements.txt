@@ -20,8 +20,3 @@ biopython==1.86
 logomaker==0.8.7
 matplotlib==3.10.9
 Pillow==12.3.0
-
-
-# Some local analysis scripts call ClustalW, PyMOL or Rosetta as external programs.
-# Local baselines use separate environments with their own version pins in
-# baselines/environment-torch.lock.txt and baselines/environment-tensorflow.lock.txt.

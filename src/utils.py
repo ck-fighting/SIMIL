@@ -14,7 +14,6 @@ MODE_STAGES = {name: stage for stage, name in STAGE_NAMES.items()}
 _PREVIOUS_NAMES = {1: "Instance Only", 2: "Instance and bags"}
 _MODE_ALIASES = {old: STAGE_NAMES[stage] for stage, old in _PREVIOUS_NAMES.items()}
 _CONFIG_NAMES = {f"stage{stage}": name for stage, name in STAGE_NAMES.items()}
-_CONFIG_NAMES["stage3_init"] = "mil_init"
 
 
 def canonical_mode(name):

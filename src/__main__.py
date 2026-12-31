@@ -11,16 +11,12 @@ from .utils import MODE_STAGES, STAGE_NAMES, canonical_mode, weight_path
 from .train import DEFAULT_CONFIG as CONFIG, PROJECT, load_config, train_supervised
 
 RELEASE_WEIGHTS = PROJECT / "output/weight"
-LEGACY_RELEASE_WEIGHTS = PROJECT / "result/Health/weight"
-ARCHIVE = PROJECT / "output/others/result"
 
 
 def check_output_path(path):
-    """Keep generated files separate from published and archived checkpoints."""
+    """Keep generated files separate from published checkpoints."""
     path = path.resolve()
-    archived_weight = path.is_relative_to(ARCHIVE) and any(
-        part.lower() == "weight" for part in path.relative_to(ARCHIVE).parts)
-    if path.is_relative_to(RELEASE_WEIGHTS) or path.is_relative_to(LEGACY_RELEASE_WEIGHTS) or archived_weight:
+    if path.is_relative_to(RELEASE_WEIGHTS):
         raise ValueError(f"Choose an output path outside the released weights: {path}")
 
 
@@ -46,11 +42,7 @@ def train_models(args, config):
                 if args.base_checkpoint is None and not source.is_file():
                     source = weight_path(args.weights, 2)
                 print(f"Starting MIL from {source}", flush=True)
-                run_dir = output / name
-                legacy_run = output / "stage3"
-                if not run_dir.exists() and legacy_run.is_dir():
-                    run_dir = legacy_run
-                checkpoint = train_mil(source, run_dir, config, args.mil_init, args.device)
+                checkpoint = train_mil(source, output / name, config, args.device)
             with TemporaryDirectory(dir=weights) as tmp:
                 pending = Path(tmp) / destination.name
                 shutil.copyfile(checkpoint, pending)
@@ -90,8 +82,6 @@ def main(argv=None):
     # Project-relative paths in the JSON are independent of the launching directory.
     weights = PROJECT / config.pop("weights_dir")
     output = PROJECT / config.pop("output_dir")
-    initializer = config.pop("stage3_init", None)
-    args.mil_init = PROJECT / initializer if initializer is not None else None
     args.weights = getattr(args, "weights", None) or weights
 
     selected = args.mode or mode
